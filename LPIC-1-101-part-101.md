@@ -2,7 +2,7 @@
 ## 101.1 Determine and configure hardware settings
 
 **Weight:** 2
-**Description:** Candidates should be able to determine and configure fundamental system hardware.²
+**Description:** Candidates should be able to determine and configure fundamental system hardware.
 
 **Key Knowledge Areas:**
 * Enable and disable integrated peripherals.
