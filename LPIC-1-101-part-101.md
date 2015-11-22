@@ -1,11 +1,9 @@
 # Topic 101: System Architecture
 ## 101.1 Determine and configure hardware settings
-Weight
-2
-Description
-Candidates should be able to determine and configure fundamental system hardware.
-| ---- | ---- |
-| qsdf | qsf  |
+
+**Weight:** 2
+**Description:** Candidates should be able to determine and configure fundamental system hardware.²
+
 **Key Knowledge Areas:**
 * Enable and disable integrated peripherals.
 * Configure systems with or without external peripherals such as keyboards.
